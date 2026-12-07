@@ -8,9 +8,9 @@
 | Brand | DIRECT ONE |
 | Website | http://directone.ro |
 | Career | https://e-infra.ro/careers/ |
-| LastScraped | 2026-12-06 |
+| LastScraped | 2026-12-07 |
 
-## Jobs (7)
+## Jobs (6)
 
 ### Coordonator Tehnic
 
@@ -42,12 +42,6 @@
 - **Location**: Bucuresti
 - **Status**: scraped
 
-### Tehnician Sisteme de Securitate
-
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/QySfQRgesf](https://electrogrup.applytojob.com/apply/jobs/details/QySfQRgesf)
-- **Location**: Cluj-Napoca
-- **Status**: scraped
-
 ### Tehnician Telecomunicatii
 
 - **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/uCiwtcDTv0](https://electrogrup.applytojob.com/apply/jobs/details/uCiwtcDTv0)
@@ -55,4 +49,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-06T15:14:07Z_
+_Generated at 2026-12-07T18:25:38Z_
