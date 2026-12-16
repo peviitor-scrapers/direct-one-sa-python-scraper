@@ -10,13 +10,7 @@
 | Career | https://e-infra.ro/careers/ |
 | LastScraped | 2026-12-16 |
 
-## Jobs (6)
-
-### Coordonator Tehnic
-
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/zD1IS6ZYxQ](https://electrogrup.applytojob.com/apply/jobs/details/zD1IS6ZYxQ)
-- **Location**: Cluj-Napoca
-- **Status**: scraped
+## Jobs (5)
 
 ### Inginer NOC
 
@@ -49,4 +43,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-16T01:53:53Z_
+_Generated at 2026-12-16T16:41:02Z_
