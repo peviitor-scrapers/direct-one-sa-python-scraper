@@ -8,20 +8,14 @@
 | Brand | DIRECT ONE |
 | Website | http://directone.ro |
 | Career | https://e-infra.ro/careers/ |
-| LastScraped | 2026-12-27 |
+| LastScraped | 2026-12-28 |
 
-## Jobs (5)
+## Jobs (4)
 
 ### Inginer NOC
 
 - **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/3cK2yXgMjn](https://electrogrup.applytojob.com/apply/jobs/details/3cK2yXgMjn)
 - **Location**: Bucuresti
-- **Status**: scraped
-
-### Inginer Proiectant Joasa Tensiune & Curenti Slabi
-
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/EtbUWrw5yM](https://electrogrup.applytojob.com/apply/jobs/details/EtbUWrw5yM)
-- **Location**: Cluj-Napoca
 - **Status**: scraped
 
 ### Technical Manager
@@ -43,4 +37,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-27T12:39:36Z_
+_Generated at 2026-12-28T15:33:16Z_
