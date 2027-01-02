@@ -8,7 +8,7 @@
 | Brand | DIRECT ONE |
 | Website | http://directone.ro |
 | Career | https://e-infra.ro/careers/ |
-| LastScraped | 2027-01-01 |
+| LastScraped | 2027-01-02 |
 
 ## Jobs (4)
 
@@ -37,4 +37,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2027-01-01T14:29:37Z_
+_Generated at 2027-01-02T12:59:41Z_
